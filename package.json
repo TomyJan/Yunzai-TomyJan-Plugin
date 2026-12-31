@@ -34,7 +34,7 @@
     "@contentauth/c2pa-node": "^0.12.5",
     "chalk": "^6.0.1",
     "date-fns": "^4.4.0",
-    "iconv-lite": "^0.7.3",
+    "iconv-lite": "^1.0.0",
     "pdf-lib-plus-encrypt": "^1.1.0",
     "sharp": "^0.35.6",
     "undici": "^8.14.1",
